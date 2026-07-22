@@ -1,0 +1,15 @@
+{
+  "valid_post_ids": [1, 5, 10, 50, 100],
+  "invalid_post_ids": [0, -1, 9999],
+  "new_post_payload": {
+    "title": "Automation Engineer role at eGain",
+    "body": "Testing a POST request as part of the automation script.",
+    "userId": 1
+  },
+  "update_post_payload": {
+    "id": 1,
+    "title": "Updated title via PUT test",
+    "body": "Updated body via automated test.",
+    "userId": 1
+  }
+}
